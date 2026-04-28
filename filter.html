@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //filter methods
+
+        //5
+
+        let num1 = [10,15,20,25,30]
+        let newnumbers = num1.filter(num => num%2==0)
+        console.log(newnumbers);
+
+
+        //6
+
+        let num2 = [10,60,30,80,45]
+        let grtrnum = num2.filter(num =>num>50);
+        console.log(grtrnum);
+        
+        //7
+
+        let students = [{name:"A",mark:60},{name:"B",mark:80}];
+        let stud = students.filter(s =>s.mark>70);
+        console.log(stud);
+        
+
+        //8
+
+        let products = [{item:"pen",price:10},{item:"bag",price:700}];
+        let filterprdts = products.filter(prod =>prod.price<500);
+        console.log(filterprdts);
+        
+        
+        
+    </script>
+</body>
+</html>

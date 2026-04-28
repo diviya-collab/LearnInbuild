@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        //9
+        let numarray = [10,20,30,40];
+        let sumnum = numarray.reduce((acc,value) => {
+            return acc+value
+        })
+        console.log(sumnum);
+        
+
+        //10
+        const prices = [{price:100},{price:200},{price:300}];
+        const totalprice = prices.reduce((acc,val)=> {
+            return acc+val.price;
+        },0)
+        console.log(totalprice);
+
+        
+        //11
+        const maxnum = [5,12,8,20,3]
+        const maximum = maxnum.reduce((max,value)=>{
+            return Math.max(max,value);
+        })
+        console.log(maximum);
+        
+        
+
+        // 12
+         let qnty = [{qty:2},{qty:5},{qty:3}]
+         let cntqty = qnty.reduce((acc,current) =>{
+            return acc+current.qty;
+         },0)
+         console.log(cntqty);
+         
+    </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //map method
+        //1
+        let onearray = [1,2,3,4,5];
+        let newarray = onearray.map(num => num*2);
+        console.log(newarray);
+    
+
+        //2
+
+        let namearray = ["abi","soundarya","diviya"];
+        let names = namearray.map(name =>name.toUpperCase());
+        console.log(names);
+        
+        
+        //3
+
+        let products1 = [{name:"laptop"},{name:"mobile"},{name:"tablet"}];
+        let allproducts = products1.map(p=>p.name);
+        console.log(allproducts);
+        // console.log(products);
+        
+        //4
+
+        let namess = ["Arun","Vijay","Kumar"];
+        namess.map(names => console.log("Mr.",names));
+
+        
+
+    </script>
+</body>
+</html>
